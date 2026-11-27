@@ -1,0 +1,624 @@
+{
+  "preparation": [
+    {
+      "title": "出发前",
+      "text": "带有效乘车证件，存好往返和住宿订单。",
+      "tag": "带有效乘车证件"
+    },
+    {
+      "title": "住宿订单",
+      "text": "确认双人实际房价、入住时间、能否寄存行李。",
+      "tag": "保存住宿订单",
+      "tag_kind": "important"
+    },
+    {
+      "title": "天气与穿衣",
+      "text": "出发前看短期预报。鞋底选防滑款，雨天可带轻便雨具。",
+      "tag": "准备防滑鞋"
+    },
+    {
+      "title": "当地时区",
+      "text": "全程使用成都当地时间（UTC+8）。"
+    }
+  ],
+  "hotels": [
+    {
+      "title": "先选住宿区域",
+      "text": "骡马市／鼓楼适合住宿预算优先，也便于把青羊与锦江拆开玩。春熙路适合想晚饭后继续逛的人，比较附近酒店的房价与街面噪音。"
+    },
+    {
+      "title": "成都鼓楼智选假日酒店",
+      "text": "优先询价。两位成人选双床或大床，具体房型、早餐、退订及目标日期可订状态以官方订单为准。",
+      "place": "gulou",
+      "price_status": "pending",
+      "links": {
+        "酒店官网": "https://www.ihg.com/holidayinnexpress/hotels/gb/en/chengdu/ctugl/hoteldetail/directions"
+      },
+      "name_en": "Holiday Inn Express Chengdu Gulou"
+    },
+    {
+      "title": "成都天府丽都喜来登饭店",
+      "text": "人民中路的全服务酒店，可查看官方房型及地铁出入口。预算有限时只在价格合适的日期考虑。",
+      "place": "lido",
+      "price_status": "pending",
+      "links": {
+        "酒店官网": "https://www.marriott.com/en-us/hotels/ctuls-sheraton-chengdu-lido-hotel/overview/"
+      },
+      "name_en": "Sheraton Chengdu Lido Hotel"
+    },
+    {
+      "title": "Upper House Chengdu",
+      "text": "太古里项目内的精品酒店，吃饭购物方便。作为品质备选先询价，若挤压餐饮预算，优先看鼓楼。",
+      "place": "li",
+      "price_status": "pending",
+      "links": {
+        "项目官网": "https://www.swireproperties.com/zh-cn/portfolio/current-developments/taikoo-li-chengdu/"
+      }
+    }
+  ],
+  "attractions": [
+    {
+      "title": "武侯祠博物馆",
+      "text": "留出约 1.5 小时。以官网当日预约和开闭馆公告为准。",
+      "place": "wu",
+      "links": {
+        "官网": "https://wuhouci.net.cn/"
+      }
+    },
+    {
+      "title": "安顺廊桥",
+      "text": "入夜后拍桥与水面倒影。可提前向酒店确认安全返程路线。",
+      "place": "photo"
+    }
+  ],
+  "events": [
+    {
+      "title": "周末市集与节庆",
+      "text": "日期确认后查活动主办方和商圈公告。本版行程可不依赖活动执行。",
+      "status": "pending"
+    }
+  ],
+  "food": [
+    {
+      "title": "马旺子（成都太古里店）",
+      "text": "川菜共享晚餐。出发前核实实际菜单与等位情况。金额计入第 1 日餐饮估算。",
+      "place": "ma",
+      "mode": "walking",
+      "from": "li",
+      "links": {
+        "菜单与分店入口": "https://www.mawangzi.cn/"
+      },
+      "price_status": "estimate",
+      "area": "春熙路 / 太古里",
+      "dish": "毛血旺、宫保茄香虾球",
+      "price": "¥90–150 / 人"
+    },
+    {
+      "title": "陈麻婆豆腐（青华路店）",
+      "text": "午餐推荐麻婆豆腐配米饭。米其林指南提供餐厅电话，可先核实节假日营业。金额计入第 2 日餐饮估算。",
+      "place": "chen",
+      "mode": "driving",
+      "from": "wu",
+      "links": {
+        "餐厅信息": "https://guide.michelin.com/gb/en/chengdu-municipality/chengdu/restaurant/chen-mapo-tofu-qinghua-road"
+      },
+      "price_status": "estimate",
+      "area": "青华路",
+      "dish": "麻婆豆腐配米饭",
+      "price": "¥40–75 / 人"
+    }
+  ],
+  "shopping": [
+    {
+      "title": "太古里与春熙路",
+      "text": "与晚餐顺路，预留 60–90 分钟。适合服饰、生活方式店和咖啡。采购辣椒制品和伴手礼时核对配料和携带限制。",
+      "place": "li"
+    }
+  ],
+  "transport": [],
+  "notes": [
+    {
+      "title": "预约与开放时间",
+      "text": "先查武侯祠的当日公告，再安排入馆和用餐。节假日为排队多留些时间。",
+      "avoid": "按平日开放时间直接前往",
+      "sources": [
+        "wu"
+      ],
+      "highlights": [
+        {
+          "phrase": "先查武侯祠的当日公告",
+          "kind": "important"
+        }
+      ]
+    },
+    {
+      "title": "夜间步行与返程",
+      "text": "沿江遇雨注意湿滑。夜景结束后走回主路，从正规候车点乘车。",
+      "avoid": "沿江拍完夜景就近随意上车"
+    },
+    {
+      "title": "节假日临时调整",
+      "text": "节假日提前核对景点预约、商场营业及夜间交通。"
+    }
+  ],
+  "days": [
+    {
+      "title": "春熙路一带吃逛",
+      "summary": "先寄存行李，下午逛太古里，晚上吃川菜。",
+      "items": [
+        {
+          "title": "寄存行李与休息",
+          "text": "日期和抵达班次待定，保留接驳缓冲。",
+          "start": "14:00",
+          "end": "15:00",
+          "place": "gulou",
+          "transport_text": "抵达枢纽 → 酒店。成都双流和成都天府是不同机场；航班、车次及实际酒店待确认。确认机场、航站楼或铁路站后，再比较地铁与正规出租车。两位带箱时核对电梯、换乘和末班时间；具体路线、耗时及费用待确认。"
+        },
+        {
+          "title": "太古里慢逛",
+          "text": "以街区和店铺为主，中途找咖啡店休息。雨天改逛附近室内商场。",
+          "start": "15:30",
+          "end": "17:00",
+          "place": "li",
+          "from": "gulou",
+          "transport_text": "酒店 → 春熙路地铁站 → 太古里。起点按实际酒店确定，留足候车和步行时间。",
+          "optional_events": [
+            0
+          ],
+          "highlights": [
+            {
+              "field": "transport_text",
+              "phrase": "留足候车和步行时间",
+              "kind": "important"
+            }
+          ]
+        },
+        {
+          "title": "马旺子吃晚饭",
+          "text": "两位可先点两三样共享，按口味调整辣度。营业时间和等位情况当天查。 晚饭后返酒店，按实际酒店地址和当天末班时间选择公共交通或正规出租车；耗时和费用待确认。",
+          "start": "17:30",
+          "end": "19:00",
+          "place": "ma",
+          "mode": "walking",
+          "from": "li",
+          "transport_text": "太古里 → 东糠市街，步行。"
+        }
+      ],
+      "route": [
+        "抵达枢纽",
+        "酒店寄存",
+        "太古里",
+        "马旺子",
+        "返回酒店"
+      ]
+    },
+    {
+      "title": "武侯祠和一顿川菜",
+      "summary": "上午看三国文化，午餐后留出休息。晚间有余力再到锦江边。",
+      "items": [
+        {
+          "title": "武侯祠博物馆",
+          "text": "优先参观三国遗迹与祠堂。按官网当天公告确认门票、预约和开放时间。 门票费用按实际预约页面核实。",
+          "start": "09:45",
+          "end": "11:30",
+          "place": "wu",
+          "from": "gulou",
+          "tag": "门票以官方预约页面为准",
+          "links": {
+            "查看武侯祠参观与票务公告": "https://wuhouci.net.cn/"
+          }
+        },
+        {
+          "title": "青华路午餐",
+          "text": "两位共享麻婆豆腐、米饭与一份素菜。",
+          "start": "12:10",
+          "end": "13:30",
+          "place": "chen",
+          "mode": "driving",
+          "from": "wu",
+          "transport_text": "武侯祠 → 青华路，打车可减少步行，时长和费用当天查询。"
+        },
+        {
+          "title": "回酒店休息",
+          "text": "不额外跨区排景点。",
+          "start": "15:00",
+          "end": "16:15",
+          "place": "gulou",
+          "from": "chen"
+        },
+        {
+          "title": "锦江拍夜景（可选）",
+          "text": "雨大或疲劳时取消。沿江走短段，留意路面湿滑。",
+          "start": "19:00",
+          "end": "20:00",
+          "place": "photo",
+          "from": "gulou",
+          "transport_text": "酒店 → 锦江沿岸。散步后从主路合法停靠点搭车返店，末班和车费当天核实。"
+        }
+      ],
+      "route": [
+        "武侯祠",
+        "青华路午餐",
+        "回酒店休息",
+        "安顺廊桥（可选）"
+      ]
+    },
+    {
+      "title": "退房与返程",
+      "summary": "梳理伴手礼和行李，依据实际航班或车次调整。",
+      "items": [
+        {
+          "title": "取行李与退房",
+          "text": "检查证件、手机、电源。酒店未订时以实际酒店为准。",
+          "start": "09:30",
+          "end": "10:30",
+          "place": "gulou"
+        },
+        {
+          "title": "预留返程接驳",
+          "text": "此时段是规划占位。根据出发站、航站楼、值机与安检重新倒排。",
+          "start": "10:45",
+          "end": "12:00",
+          "transport_text": "酒店 → 实际返程枢纽。等机场、航站楼或铁路站及班次确定后，比较地铁与正规出租车；换乘、耗时和费用待确认。"
+        }
+      ],
+      "route": [
+        "取行李与退房",
+        "返程枢纽"
+      ]
+    }
+  ],
+  "apps": [
+    {
+      "title": "高德地图",
+      "text": "按官网指引检查当地覆盖、注册与所需权限。",
+      "category": "地图导航",
+      "availability": "verified",
+      "requirements": {
+        "local_phone": false,
+        "local_card": false,
+        "local_id": false
+      },
+      "alternative": "用前台提供的交通指引",
+      "links": {
+        "官网": "https://www.amap.com/"
+      },
+      "sources": [
+        "amap_public"
+      ],
+      "notes": "已核实官网公开地点和路线查询；仅针对基本查询，不包括登录后的保存或打车。"
+    },
+    {
+      "title": "微信支付",
+      "text": "按官网指引检查当地覆盖、注册与所需权限。",
+      "category": "当地支付",
+      "availability": "verified",
+      "requirements": {
+        "local_phone": false,
+        "local_card": false,
+        "local_id": false
+      },
+      "alternative": "随身带少量现金",
+      "links": {
+        "官网": "https://pay.weixin.qq.com/"
+      },
+      "international_card": true,
+      "sources": [
+        "visitor_payments"
+      ],
+      "notes": "境外手机号、支持的境外银行卡可用于注册与绑卡；仍须按服务指引完成账户验证。"
+    },
+    {
+      "title": "支付宝",
+      "text": "按官网指引检查当地覆盖、注册与所需权限。",
+      "category": "当地支付",
+      "availability": "verified",
+      "requirements": {
+        "local_phone": false,
+        "local_card": false,
+        "local_id": false
+      },
+      "alternative": "保留另一个支付方式",
+      "links": {
+        "官网": "https://www.alipay.com/"
+      },
+      "international_card": true,
+      "sources": [
+        "visitor_payments"
+      ],
+      "notes": "境外手机号、支持的境外银行卡可用于注册与绑卡；仍须按服务指引完成账户验证。"
+    },
+    {
+      "title": "美团",
+      "text": "按官网指引检查当地覆盖、注册与所需权限。",
+      "category": "餐饮与本地生活",
+      "availability": "pending",
+      "requirements": {},
+      "alternative": "到店查看菜单或询问营业时间",
+      "links": {
+        "官网": "https://www.meituan.com/"
+      }
+    },
+    {
+      "title": "大众点评",
+      "text": "按官网指引检查当地覆盖、注册与所需权限。",
+      "category": "美食查询",
+      "availability": "pending",
+      "requirements": {},
+      "alternative": "电话询问分店",
+      "links": {
+        "官网": "https://www.dianping.com/"
+      }
+    },
+    {
+      "title": "滴滴出行",
+      "text": "按官网指引检查当地覆盖、注册与所需权限。",
+      "category": "打车",
+      "availability": "pending",
+      "requirements": {},
+      "alternative": "从正规出租车候车点乘车",
+      "links": {
+        "官网": "https://www.didiglobal.com/"
+      }
+    }
+  ],
+  "packing": [
+    {
+      "id": "id",
+      "category": "证件与订单",
+      "title": "乘车证件"
+    },
+    {
+      "id": "orders",
+      "category": "证件与订单",
+      "title": "车票和酒店订单"
+    },
+    {
+      "id": "shoes",
+      "category": "衣物",
+      "title": "舒适防滑鞋"
+    },
+    {
+      "id": "rain",
+      "category": "衣物",
+      "title": "雨伞或轻便雨衣"
+    },
+    {
+      "id": "charge",
+      "category": "电子设备",
+      "title": "充电器和数据线"
+    },
+    {
+      "id": "power",
+      "category": "电子设备",
+      "title": "符合承运方规定的充电宝"
+    },
+    {
+      "id": "toiletry",
+      "category": "洗护与个人用品",
+      "title": "牙刷、洗护用品和常用个人物品"
+    },
+    {
+      "id": "cash",
+      "category": "其他",
+      "title": "少量现金和备用付款方式"
+    }
+  ],
+  "trip": {
+    "id": "chengdu-slow-3d",
+    "destination": "成都",
+    "roman_name": "Chengdu",
+    "region": "CN",
+    "theme": "三天两晚，慢慢吃遍成都",
+    "dates": "日期待定",
+    "travelers": 2,
+    "stay": "住宿建议 · 青羊 / 锦江",
+    "cover_credit": "安顺廊桥夜景 · Travel Coffee Book / CC0",
+    "assumptions": [
+      "按两位成人、三天两晚和轻松节奏规划。",
+      "抵达枢纽和酒店待定。每日时间为建议时段，营业、预约及交通需按实际日期确认。"
+    ],
+    "preference": "美食与轻松游",
+    "cover_alt": "成都安顺廊桥夜景，金色灯光倒映在锦江水面",
+    "cover_source": "https://commons.wikimedia.org/wiki/File:Anshun_Bridge_at_night.jpg"
+  },
+  "sources": {
+    "gulou": {
+      "title": "IHG",
+      "url": "https://www.ihg.com/holidayinnexpress/hotels/gb/en/chengdu/ctugl/hoteldetail/directions",
+      "checked_at": "2026-11-26"
+    },
+    "lido": {
+      "title": "万豪官网",
+      "url": "https://www.marriott.com/en-us/hotels/ctuls-sheraton-chengdu-lido-hotel/overview/",
+      "checked_at": "2026-11-26"
+    },
+    "li": {
+      "title": "太古地产",
+      "url": "https://www.swireproperties.com/zh-cn/portfolio/current-developments/taikoo-li-chengdu/",
+      "checked_at": "2026-11-26"
+    },
+    "wu": {
+      "title": "武侯祠博物馆",
+      "url": "https://wuhouci.net.cn/",
+      "checked_at": "2026-11-26"
+    },
+    "ma": {
+      "title": "马旺子官网",
+      "url": "https://www.mawangzi.cn/",
+      "checked_at": "2026-11-26"
+    },
+    "chen": {
+      "title": "米其林指南",
+      "url": "https://guide.michelin.com/gb/en/chengdu-municipality/chengdu/restaurant/chen-mapo-tofu-qinghua-road",
+      "checked_at": "2026-11-26"
+    },
+    "photo": {
+      "title": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Anshun_Bridge_at_night.jpg",
+      "checked_at": "2026-11-26"
+    },
+    "amap_public": {
+      "title": "高德地图公开查询与路线规划",
+      "url": "https://www.amap.com/",
+      "checked_at": "2026-11-26"
+    },
+    "visitor_payments": {
+      "title": "中国政府网境外人员移动支付指南",
+      "url": "https://english.www.gov.cn/2025special/bizexpatsinchina2025",
+      "checked_at": "2026-11-26"
+    }
+  },
+  "places": {
+    "gulou": {
+      "title": "成都鼓楼智选假日酒店",
+      "address": "青羊区大墙西街72号",
+      "city": "成都",
+      "sources": [
+        "gulou"
+      ]
+    },
+    "lido": {
+      "title": "成都天府丽都喜来登饭店",
+      "address": "青羊区人民中路一段15号",
+      "city": "成都",
+      "sources": [
+        "lido"
+      ]
+    },
+    "li": {
+      "title": "成都太古里",
+      "address": "锦江区中纱帽街8号",
+      "city": "成都",
+      "sources": [
+        "li"
+      ]
+    },
+    "wu": {
+      "title": "成都武侯祠博物馆",
+      "address": "武侯区武侯祠大街231号",
+      "city": "成都",
+      "sources": [
+        "wu"
+      ]
+    },
+    "ma": {
+      "title": "马旺子（成都太古里店）",
+      "address": "锦江区东糠市街1号1楼",
+      "city": "成都",
+      "sources": [
+        "ma"
+      ]
+    },
+    "chen": {
+      "title": "陈麻婆豆腐（青华路店）",
+      "address": "青羊区青华路10号附10–12号",
+      "city": "成都",
+      "sources": [
+        "chen"
+      ]
+    },
+    "photo": {
+      "title": "安顺廊桥",
+      "address": "锦江区锦江沿岸安顺廊桥",
+      "city": "成都",
+      "sources": [
+        "photo"
+      ]
+    }
+  },
+  "budget": {
+    "currency": "CNY",
+    "limit": 3000,
+    "notes": "两人合计。房费仅作预算目标。跨城往返机票或车票、超额购物和保险另计。",
+    "items": [
+      {
+        "category": "住宿",
+        "title": "两晚住宿预算目标",
+        "amount": 1000,
+        "status": "estimate"
+      },
+      {
+        "category": "餐饮",
+        "title": "抵达日",
+        "amount": 240,
+        "status": "estimate",
+        "day": 1
+      },
+      {
+        "category": "餐饮",
+        "title": "完整游玩日",
+        "amount": 340,
+        "status": "estimate",
+        "day": 2
+      },
+      {
+        "category": "餐饮",
+        "title": "返程日",
+        "amount": 160,
+        "status": "estimate",
+        "day": 3
+      },
+      {
+        "category": "市内交通",
+        "title": "地铁和短程用车",
+        "amount": 200,
+        "status": "estimate"
+      },
+      {
+        "category": "机场接驳",
+        "title": "枢纽往返预留",
+        "amount": 260,
+        "status": "estimate"
+      },
+      {
+        "category": "门票",
+        "title": "景点预留",
+        "amount": 150,
+        "status": "estimate",
+        "day": 2
+      },
+      {
+        "category": "购物",
+        "title": "伴手礼",
+        "amount": 250,
+        "status": "estimate"
+      },
+      {
+        "category": "备用金",
+        "title": "排队、临时改乘和加餐",
+        "amount": 220,
+        "status": "estimate"
+      }
+    ]
+  },
+  "dishes": [
+    {
+      "title": "麻婆豆腐",
+      "price": "¥25–55 / 份",
+      "price_status": "estimate"
+    },
+    {
+      "title": "宫保鸡丁",
+      "price": "¥35–70 / 份",
+      "price_status": "estimate"
+    },
+    {
+      "title": "红油抄手",
+      "price": "¥12–28 / 碗",
+      "price_status": "estimate"
+    }
+  ],
+  "useful_links": [
+    {
+      "title": "成都武侯祠博物馆",
+      "text": "查询开放时间、票务与参观公告。",
+      "source": "wu"
+    },
+    {
+      "title": "成都太古里 · 太古地产",
+      "text": "查询商圈位置、交通与项目官网入口。",
+      "source": "li"
+    }
+  ]
+}

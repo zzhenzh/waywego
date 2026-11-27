@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src data:; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>$title · WayWeGo</title>
+<style>$css</style>
+</head>
+<body data-trip="$trip_id">
+$chapter_symbols
+<a class="skip" href="#overview">跳到行程</a>
+<header class="cover shell" id="cover">
+  <div class="cover-copy">
+    <p class="brand">WayWeGo <span class="brand-tag">｜一起出发</span></p>
+    <div class="destination"><h1>$title</h1><p class="hand">$roman</p></div>
+    <p class="theme">$theme</p>
+    <p class="meta"><span class="ink-underline">$dates</span><span class="ink-underline">$duration 天</span><span class="ink-underline">$travelers 人</span></p>
+    $stay
+    <a class="explore" href="#overview">探索行程</a>
+  </div>
+  <figure class="cover-art">
+    <div class="frame">$cover_image
+      <svg viewBox="0 0 800 520" preserveAspectRatio="none" aria-hidden="true"><path d="M13 22 Q214 5 388 13 T786 10 Q795 138 789 266 T791 508 Q528 518 339 507 T10 510 Q2 351 12 199 T13 22Z"/></svg>
+    </div>
+    $credit
+  </figure>
+</header>
+<header class="top"><div class="shell top-inner">
+  <a class="brand hand top-brand" href="#cover">WayWeGo</a>
+  <div class="actions"><a href="#packing">打包清单</a><button id="print" type="button" hidden>打印 / PDF</button></div>
+</div></header>
+<div class="shell layout">
+  <aside aria-label="章节目录">
+    <button type="button" id="menu" aria-expanded="false" aria-controls="toc" hidden>行程目录 <span aria-hidden="true">＋</span></button>
+    <nav id="toc" aria-label="行程目录">$toc</nav>
+  </aside>
+  <main>$sections
+    <footer><p class="hand blessing" lang="en"><span class="footer-brand">WayWeGo</span> · $blessing</p></footer>
+  </main>
+</div>
+<a id="back-top" class="back-top" href="#cover" aria-label="返回顶部" title="返回顶部" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20Q11 13 12 4m-6 6 6-6 6 6"/></svg></a>
+<script>$javascript</script>
+</body>
+</html>
