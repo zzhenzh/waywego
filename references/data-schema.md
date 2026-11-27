@@ -38,7 +38,7 @@
 - 酒店可提供 `name_en` 和成对的 `check_in` / `check_out`（YYYY-MM-DD）。官网入口使用经核实的 `官网` 或 `酒店官网` 键，第三方入口用 `预订平台`。入住日期未知时留空。
 - 注意事项可用 `avoid` 表达经核实且需要避免的做法，`text` 写可执行建议。
 
-## V7.0 封面与正文高亮
+## 封面与正文高亮
 
 - `trip.cover_alt` 是实际画面的替代文本，`trip.cover_credit` 写作者、来源及许可，`trip.cover_source` 为 HTTPS 图片详情或许可证明。渲染时用 `--cover` 显式传入核实授权的本地图片。字段可选，兼容旧版数据。
 - 在准备事项、行程节点及其他正文卡片的 `highlights` 数组中，按重要性写入 `{"phrase":"不少于 6 个月","kind":"important"}`。`phrase` 必须是原文中实际出现的短语，最多 48 字符。`field` 默认 `text`，行程中的交通短语可指定 `transport_text`。
